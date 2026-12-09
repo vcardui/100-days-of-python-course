@@ -5,8 +5,7 @@ Crossy Road-inspired game built in Python using the Turtle graphics library.
 Create a simple game using Turtle library to better understand how Object Oriented Programming is used in real life.
 
 ### Working project demo
-
-Screen Recording 2025-08-29 at 18.12.47.mov
+https://github.com/user-attachments/assets/6c5e1861-0894-4838-8ae2-ad3dbbb3fe47
 
 ## 🙌 Project Personal Milestones
 - Learned how to use the Screen object to create animations by continuously updating it
