@@ -65,8 +65,6 @@ def new_level():
 
 # ------------------------- Code ---------------------------
 # Screen settings
-
-
 screen.listen()
 screen.onkey(player.up, "Up")
 
