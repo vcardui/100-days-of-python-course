@@ -10,4 +10,5 @@ All my first Python programming projects from the App Brewery’s 100 Days of Co
 | [Crossy Turtle](crossy-turtle) | Crossy Road-inspired game built in Python using the Turtle graphics library. | https://github.com/user-attachments/assets/6c5e1861-0894-4838-8ae2-ad3dbbb3fe47 |
 | [Hangman](hangman) | Console Hangman game to practice basic loops and conditions| Guess a letter: *u*<br>Letter u isn't in the word. You have 3 lives left.<br><br>`+---+`<br>`\|   \|`<br>`O   \|`<br>`/\|  \|`<br>`    \|`<br>`=========`<br><br>Guess a letter: *o*<br>peekaboo<br>Congratulations. You have won! |
 | [Cookie Clicker](cookie-clicker) |  Automate online Cookie Game user actions with Selenium Webdriver| https://github.com/user-attachments/assets/c627ff91-0388-446e-b968-7d45c19b9c00 |
-|  |  |
+| [Coffee Machine](coffee-machine) | Coffee machine simulation on console to better understand how to use OOP | What would you like? (espresso/latte/cappuccino): latte<br>\*\* Your answer is valid<br>Please insert coins<br>How many quarters? 45<br>How many dimes? 2<br>How many nickels? 4<br>How many pennies? 0<br>Your total money is: $11.65<br>Here is $9.15 in change<br>Thanks for your purchase. Here is your coffee: ☕️ |
+|  |  |  |
