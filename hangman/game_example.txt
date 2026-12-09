@@ -1,0 +1,80 @@
+/Users/vanessa/Downloads/HangmanGame-main/.venv/bin/python /Users/vanessa/Downloads/HangmanGame-main/main.py 
+ 
+ _                                             
+| |                                            
+| |__   __ _ _ __   __ _ _ __ ___   __ _ _ __  
+| '_ \ / _` | '_ \ / _` | '_ ` _ \ / _` | '_ \ 
+| | | | (_| | | | | (_| | | | | | | (_| | | | |
+|_| |_|\__,_|_| |_|\__, |_| |_| |_|\__,_|_| |_|
+                    __/ |                      
+                   |___/    
+________
+
+Guess a letter: a
+____a___
+
+Guess a letter: b
+____ab__
+
+Guess a letter: m
+Letter m isn't in the word. You have 6 lives left.
+
+  +---+
+  |   |
+      |
+      |
+      |
+      |
+=========
+
+
+Guess a letter: c
+Letter c isn't in the word. You have 5 lives left.
+
+  +---+
+  |   |
+  O   |
+      |
+      |
+      |
+=========
+
+
+Guess a letter: k
+___kab__
+
+Guess a letter: l
+Letter l isn't in the word. You have 4 lives left.
+
+  +---+
+  |   |
+  O   |
+  |   |
+      |
+      |
+=========
+
+
+Guess a letter: e
+_eekab__
+
+Guess a letter: p
+peekab__
+
+Guess a letter: u
+Letter u isn't in the word. You have 3 lives left.
+
+  +---+
+  |   |
+  O   |
+ /|   |
+      |
+      |
+=========
+
+Guess a letter: o
+peekaboo
+
+Congratualions. You have won!
+
+Process finished with exit code 0
