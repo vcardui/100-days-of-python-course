@@ -1,0 +1,8 @@
+/Users/vanessa/Desktop/tests/.venv/bin/python /Users/vanessa/Desktop/tests/main.py 
+['Cursor - 15', 'Autoclicks every 5 seconds.', 'Grandma - 100', 'A nice grandma to bake more cookies.', 'Factory - 500', 'Produces large quantities of cookies.', 'Mine - 2,000', 'Mines out cookie dough and chocolate chips.', 'Shipment - 7,000', 'Brings in fresh cookies from the cookie planet.', 'Alchemy lab - 50,000', 'Turns gold into cookies!', 'Portal - 1,000,000', 'Opens a door to the Cookieverse.', 'Time machine - 123,456,789', 'Brings cookies from the past, before they were even eaten.']
+cursor: ['Cursor - 15', 'Autoclicks every 5 seconds.']
+store_items: {'Cursor': '15', 'Grandma': '100', 'Factory': '500', 'Mine': '2,000', 'Shipment': '7,000', 'Alchemy lab': '50,000', 'Portal': '1,000,000', 'Time machine': '123,456,789'}
+money: 95
+['Cursor - 15', 'Autoclicks every 5 seconds.', 'Grandma - 100', 'A nice grandma to bake more cookies.', 'Factory - 500', 'Produces large quantities of cookies.', 'Mine - 2,000', 'Mines out cookie dough and chocolate chips.', 'Shipment - 7,000', 'Brings in fresh cookies from the cookie planet.', 'Alchemy lab - 50,000', 'Turns gold into cookies!', 'Portal - 1,000,000', 'Opens a door to the Cookieverse.', 'Time machine - 123,456,789', 'Brings cookies from the past, before they were even eaten.']
+
+Process finished with exit code 0
