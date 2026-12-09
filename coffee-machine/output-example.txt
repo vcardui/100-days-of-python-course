@@ -1,0 +1,12 @@
+/Users/vanessa/Desktop/tests/.venv/bin/python /Users/vanessa/Desktop/tests/main.py 
+What would you like? (espresso/latte/cappuccino): latte
+** Your answer is valid
+Please insert coins
+How many quarters? 45
+How many dimes? 2
+How many nickles? 4
+How many pennies? 0
+Your total money is: $11.65
+Here is $9.15 in change
+Thanks for your purchase. Here is your coffee: ☕️
+What would you like? (espresso/latte/cappuccino): 
