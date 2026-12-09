@@ -13,13 +13,13 @@
 # +----------------------------------------------------------------------------+
 
 # ------------------------- Imports -------------------------
-from turtle import Screen
 from player_class import Player
 from car_manager_class import CarManager
 from scoreboard_class import Scoreboard
 
 # ------------------------- Libraries -----------------------
 import time
+from turtle import Screen
 
 # ------------------------- Constraints ---------------------
 FINISH_LINE_Y = 265
