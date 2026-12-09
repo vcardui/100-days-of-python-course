@@ -9,3 +9,5 @@ All my first Python programming projects from the App Brewery’s 100 Days of Co
 | [Aang Mail Merge](aang-mail-merge) | Automate the creation of simple party invitations| [Cómo implementar operaciones CRUD un archivo externo](https://www.carduitech.com/blog/como-hacer/como-implementar-operaciones-crud-un-archivo-externo) |
 | [Crossy Turtle](crossy-turtle) | Crossy Road-inspired game built in Python using the Turtle graphics library. | https://github.com/user-attachments/assets/6c5e1861-0894-4838-8ae2-ad3dbbb3fe47 |
 |  |  |
+| [Hangman](hangman) | Console Hangman game to practice basic loops and conditions| |
+|  |  |
