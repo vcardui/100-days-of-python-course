@@ -7,8 +7,8 @@
  # | www.carduitech.com/license/
  # +----------------------------------------------------------------------------+
  # | Author.......: Vanessa Reteguín <vanessa@reteguin.com>
- # | First release: April 10th, 2024
- # | Last update..: December 8th, 2026
+ # | First release: January 3rd, 2023
+ # | Last update..: April 10th, 2024
  # | WhatIs.......: Stock News SMS - Main
  # +----------------------------------------------------------------------------+
 
